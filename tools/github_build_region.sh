@@ -45,7 +45,7 @@ echo "[NAVIO] Disk awal:"
 df -h "$OUT"
 
 echo "[NAVIO] Unduh PBF dari Geofabrik: $PBF_URL"
-curl -fL --retry 3 --connect-timeout 30 "$PBF_URL" -o "$OUT/raw.osm.pbf"
+curl -4 -fL --retry 5 --retry-delay 10 --retry-connrefused --connect-timeout 30 "$PBF_URL" -o "$OUT/raw.osm.pbf"
 test -s "$OUT/raw.osm.pbf"
 
 if [ -n "$BBOX" ]; then
