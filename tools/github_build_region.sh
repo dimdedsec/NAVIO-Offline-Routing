@@ -44,9 +44,31 @@ esac
 echo "[NAVIO] Disk awal:"
 df -h "$OUT"
 
-echo "[NAVIO] Unduh PBF dari Geofabrik: $PBF_URL"
-curl -4 -fL --retry 5 --retry-delay 10 --retry-connrefused --connect-timeout 30 "$PBF_URL" -o "$OUT/raw.osm.pbf"
-test -s "$OUT/raw.osm.pbf"
+echo "[NAVIO] Unduh PBF ($REGION) dengan fallback otomatis..."
+URLS=(
+  "$PBF_URL"
+  "${PBF_URL/https:\/\//http://}"
+)
+if [ "$REGION" = "jambi" ]; then
+  URLS+=(
+    "https://download.openstreetmap.fr/extracts/asia/indonesia/jambi-latest.osm.pbf"
+    "https://download.openstreetmap.fr/extracts/asia/indonesia-latest.osm.pbf"
+  )
+fi
+
+DOWNLOADED=0
+for U in "${URLS[@]}"; do
+  echo "[NAVIO] Mencoba: $U"
+  if curl -4 -fL -A "NAVIO-Offline-Builder/1.0" \
+    --retry 3 --retry-delay 10 --retry-connrefused --connect-timeout 25 \
+    "$U" -o "$OUT/raw.osm.pbf"; then
+    DOWNLOADED=1
+    break
+  fi
+  rm -f "$OUT/raw.osm.pbf"
+done
+test "$DOWNLOADED" -eq 1 && test -s "$OUT/raw.osm.pbf"
+
 
 if [ -n "$BBOX" ]; then
   echo "[NAVIO] Ekstrak bbox $REGION ($BBOX)"
