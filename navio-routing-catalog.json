@@ -1,1 +1,12 @@
-{"schema": 1, "packages": []}
+{
+  "schema": 1,
+  "packages": [
+    {
+      "id": "jambi",
+      "label": "Jambi & Koridor Sekitar",
+      "url": "https://github.com/dimdedsec/NAVIO-Offline-Routing/releases/download/routing-jambi-51497920587-1/jambi-tiles.tar",
+      "bytes": 89845760,
+      "sha256": "db0f178948bda6e7bd12841bd59ff6374d7051fe70d9cd7511e7ca7b95a6203c"
+    }
+  ]
+}
