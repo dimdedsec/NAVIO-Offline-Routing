@@ -67,9 +67,9 @@ done
 
 PAYLOAD="{\"locations\":[${LOC1},${LOC2}],\"costing\":\"motorcycle\",\"directions_options\":{\"units\":\"kilometers\"}}"
 RESP="$(curl -fsS -X POST http://127.0.0.1:8002/route -H 'Content-Type: application/json' -d "$PAYLOAD")"
-printf '%s' "$RESP" | python3 - << 'PY'
-import sys, json
-d = json.load(sys.stdin)
+RESP_JSON="$RESP" python3 - << 'PY'
+import os, json
+d = json.loads(os.environ['RESP_JSON'])
 s = d['trip']['summary']
 assert s['length'] > 0.2 and s['time'] > 10, s
 print(f"PASS smoke route: {s['length']:.2f} km, {s['time']:.0f} s")
