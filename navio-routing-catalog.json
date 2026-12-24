@@ -7,6 +7,13 @@
       "url": "https://github.com/dimdedsec/NAVIO-Offline-Routing/releases/download/routing-jambi-51497920587-1/jambi-tiles.tar",
       "bytes": 89845760,
       "sha256": "db0f178948bda6e7bd12841bd59ff6374d7051fe70d9cd7511e7ca7b95a6203c"
+    },
+    {
+      "id": "sumatra",
+      "label": "Sumatra",
+      "url": "https://github.com/dimdedsec/NAVIO-Offline-Routing/releases/download/routing-sumatra-51498985802-1/sumatra-tiles.tar",
+      "bytes": 418580480,
+      "sha256": "39138dad8cbc21aca3aa7bb508f214cf25eb9b8ffa94c8a9178dd375ac105935"
     }
   ]
 }
