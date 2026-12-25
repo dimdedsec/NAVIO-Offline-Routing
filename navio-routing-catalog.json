@@ -23,6 +23,13 @@
       "sha256": "344591059be7e0a5b01d4c2ac613a568bc0087b49901eacfb81c8d4940b9606b"
     },
     {
+      "id": "sulawesi",
+      "label": "Sulawesi",
+      "url": "https://github.com/dimdedsec/NAVIO-Offline-Routing/releases/download/routing-sulawesi-51509841710-2/sulawesi-tiles.tar",
+      "bytes": 146350080,
+      "sha256": "306f8bc5bedd373ad7c5c454001ac9a933d0b4e0128b78746f46270596b26bd6"
+    },
+    {
       "id": "sumatra",
       "label": "Sumatra",
       "url": "https://github.com/dimdedsec/NAVIO-Offline-Routing/releases/download/routing-sumatra-51498985802-1/sumatra-tiles.tar",
