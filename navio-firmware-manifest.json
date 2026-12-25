@@ -1,0 +1,8 @@
+{
+  "version": "v0.17.0 D4 HF23",
+  "versionCode": 144,
+  "url": "https://raw.githubusercontent.com/dimdedsec/NAVIO-Offline-Routing/main/firmware/fw-hf23/ESP32_NavDevice.ino.bin",
+  "sha256": "f9b5c179c3a86125aae9b1ea3a0f1d01fec8d615209c471e6870a3b97fc456ea",
+  "sizeBytes": 1649984,
+  "changelog": "Rombakan penuh UI otomotif LVGL 9 di semua menu ESP32, perbaikan notifikasi sampai tujuan, dan tombol pintasan alamat tersimpan."
+}
