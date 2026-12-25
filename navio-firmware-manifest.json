@@ -1,8 +1,8 @@
 {
-  "version": "v0.17.0 D4 HF25",
-  "versionCode": 145,
-  "url": "https://raw.githubusercontent.com/dimdedsec/NAVIO-Offline-Routing/main/firmware/fw-hf25/ESP32_NavDevice.ino.bin",
-  "sha256": "dc90a6ba61fcc682b3c8ee57aa90cc68bf23d2ce4456876987ae4b1427c7f757",
-  "sizeBytes": 1650880,
-  "changelog": "test update OTA jika versi sudah sama"
+  "version": "v0.17.0 D4 HF26",
+  "versionCode": 146,
+  "url": "https://raw.githubusercontent.com/dimdedsec/NAVIO-Offline-Routing/main/firmware/fw-hf26/ESP32_NavDevice.ino.bin",
+  "sha256": "0361725c9ff7bf143541f1c36bc9faad7a55d4d834a6e75cad0eb64508865383",
+  "sizeBytes": 1751216,
+  "changelog": "Perbaikan bug, peningkatan stabilitas OTA, dan pembaruan UI NAVIO."
 }
