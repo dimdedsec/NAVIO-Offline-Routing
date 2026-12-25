@@ -23,6 +23,13 @@
       "sha256": "344591059be7e0a5b01d4c2ac613a568bc0087b49901eacfb81c8d4940b9606b"
     },
     {
+      "id": "nusa-tenggara",
+      "label": "Bali & Nusa Tenggara",
+      "url": "https://github.com/dimdedsec/NAVIO-Offline-Routing/releases/download/routing-nusa-tenggara-51719235951-1/nusa-tenggara-tiles.tar",
+      "bytes": 131225600,
+      "sha256": "469b80a5718d5562db8a93e54f01ea29c1c3707ab3ba119f05820df6bfa99b84"
+    },
+    {
       "id": "sulawesi",
       "label": "Sulawesi",
       "url": "https://github.com/dimdedsec/NAVIO-Offline-Routing/releases/download/routing-sulawesi-51509841710-2/sulawesi-tiles.tar",
