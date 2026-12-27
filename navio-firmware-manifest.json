@@ -1,8 +1,8 @@
 {
   "version": "v0.17.0 D4 HF31",
-  "versionCode": 152,
+  "versionCode": 153,
   "url": "https://raw.githubusercontent.com/dimdedsec/NAVIO-Offline-Routing/main/firmware/fw-hf31/ESP32_NavDevice.ino.bin",
-  "sha256": "a09ccc9d6bbd6be377a582aa3b140c46e91b70d4f5af2d6f32c4bd142dfc57dc",
-  "sizeBytes": 1743392,
+  "sha256": "773d4a9a7b18b923cc2d5d88e1234359e492fd72c973d509b42ad236ee14eab6",
+  "sizeBytes": 1743696,
   "changelog": "Pembaruan OTA otomatis v0.17.0 D4 HF31."
 }
