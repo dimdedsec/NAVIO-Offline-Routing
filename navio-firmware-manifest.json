@@ -1,8 +1,8 @@
 {
   "version": "v0.17.0 D4 HF49",
-  "versionCode": 157,
+  "versionCode": 158,
   "url": "https://raw.githubusercontent.com/dimdedsec/NAVIO-Offline-Routing/main/firmware/fw-hf49/ESP32_NavDevice.ino.bin",
-  "sha256": "7a32036b7ef37817186f8659c6833126978c991b02c468f457a4338e2b82e4ae",
+  "sha256": "382b800048f33c6b0e8c37e53b30749367a054156e149f51f683eed28afa536d",
   "sizeBytes": 1786592,
   "changelog": "Pembaruan OTA otomatis v0.17.0 D4 HF49."
 }
