@@ -1,8 +1,8 @@
 {
   "version": "v0.17.0 D4 HF53",
-  "versionCode": 162,
+  "versionCode": 163,
   "url": "https://raw.githubusercontent.com/dimdedsec/NAVIO-Offline-Routing/main/firmware/fw-hf53/ESP32_NavDevice.ino.bin",
-  "sha256": "722eccc726264fb99dde0bf968e43ceee002b97309a18d0c71cbf041290af0f7",
-  "sizeBytes": 1786752,
+  "sha256": "bc694f94a55b6c1ad0b07b153b6633319ebe0dd53958ab7700f86e954fb71d0a",
+  "sizeBytes": 1788880,
   "changelog": "Pembaruan OTA otomatis v0.17.0 D4 HF53."
 }
