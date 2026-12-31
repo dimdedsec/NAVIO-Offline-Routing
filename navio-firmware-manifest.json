@@ -1,8 +1,8 @@
 {
-  "version": "v0.17.3 D4 HF57",
-  "versionCode": 166,
-  "url": "https://raw.githubusercontent.com/dimdedsec/NAVIO-Offline-Routing/main/firmware/fw-hf57/ESP32_NavDevice.ino.bin",
-  "sha256": "d40c2d4d98df49e859e91e2ed7c254e92cafc1875acf2c10ee77b6ba17a523ea",
-  "sizeBytes": 1799152,
-  "changelog": "Pembaruan OTA otomatis v0.17.3 D4 HF57."
+  "version": "v0.17.4 D4 HF58",
+  "versionCode": 167,
+  "url": "https://raw.githubusercontent.com/dimdedsec/NAVIO-Offline-Routing/main/firmware/fw-hf58/ESP32_NavDevice.ino.bin",
+  "sha256": "c9784c27c848669021980272c78da9d6671118c14d2beb53fa588721f6668f23",
+  "sizeBytes": 1801344,
+  "changelog": "Pembaruan OTA otomatis v0.17.4 D4 HF58."
 }
